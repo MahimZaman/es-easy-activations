@@ -1,0 +1,3 @@
+.api_tab_options a::before {
+    content : "\f124" !important;
+}

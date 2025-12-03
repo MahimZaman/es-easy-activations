@@ -1,0 +1,19 @@
+.es-product-custom-options{
+    display: flex ;
+    width: 100% ;
+    justify-content: space-between;
+}
+
+.es-product-custom-options > p{
+    width: 49% ;
+}
+
+@media(max-width: 767px){
+    .es-product-custom-options > p{
+        width: 100% ;
+    }
+
+    .es-product-custom-options{
+        flex-wrap: wrap ;
+    }
+}

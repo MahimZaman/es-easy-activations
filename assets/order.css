@@ -1,0 +1,7 @@
+.metabox-wrap table.esim-data th, .metabox-wrap table.esim-data td {
+    text-align: left;
+}
+
+table.esim-data{
+    width: 100% ;
+}
